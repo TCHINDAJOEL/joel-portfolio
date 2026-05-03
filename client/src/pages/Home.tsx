@@ -230,7 +230,7 @@ const projects = [
     icon: <Cloud className="w-5 h-5" />,
     mockupBg: "bg-gradient-to-br from-blue-100 to-sky-200",
     image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663603463991/D2zue6JCGu7exhmfpyz7Po/proj_gcp-UmJB7fYUUzYdLy9opYRqUL.webp",
-    link: null,
+    link:"https://github.com/TCHINDAJOEL/nyc-yellow-taxi-trips.git",
     highlight: true,
   },
   {
@@ -241,7 +241,7 @@ const projects = [
     badgeColor: "bg-violet-600",
     description:
       "Assistant capable d'interroger des sources de donnees en langage naturel. Architecture agentique SaaS/Enterprise avec orchestrateur, memoire persistante, connecteurs multi-sources, generation et validation SQL automatisees.",
-    tags: ["IA", "LLM", "Python", "SQL", "SaaS"],
+    tags: ["IA", "LLM", "Python", "SQL"],
     accent: "bg-violet-500",
     icon: <Cpu className="w-5 h-5" />,
     mockupBg: "bg-gradient-to-br from-violet-100 to-purple-200",
@@ -262,7 +262,7 @@ const projects = [
     icon: <Layers className="w-5 h-5" />,
     mockupBg: "bg-gradient-to-br from-indigo-100 to-blue-200",
     image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663603463991/D2zue6JCGu7exhmfpyz7Po/proj_deeplungnet-i795sjhsKeteNdP7eaagUr.webp",
-    link: null,
+    link: "https://github.com/TCHINDAJOEL/Medical-VisionAI.git",
     highlight: false,
   },
   {
